@@ -1,6 +1,6 @@
 # Hi, I'm Marion Liew · 刘明瑞
 
-I enjoy turning flashes of ideas into things that actually work.
+Conjecture. Refutation. Skin in the game.
 
 ## Selected projects
 
