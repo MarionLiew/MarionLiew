@@ -4,7 +4,7 @@ Conjecture. Refutation. Skin in the game.
 
 ## Current interests
 
-CTA · HFT
+CTA · ARB
 
 ## Elsewhere
 
